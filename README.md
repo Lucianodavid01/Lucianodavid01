@@ -1,32 +1,36 @@
-## Hi, I'm Luciano David
+# Hi, I'm Luciano David
 
-IT Infrastructure | Networking | Cybersecurity | Cloud & DevOps
+### IT Infrastructure | Networking | Cybersecurity | Cloud & DevOps
 
-  Sou um futuro engenheiro de redes e cibersegurança, atualmente estudando e desenvolvendo habilidades práticas em infraestrutura, redes, sistemas linus e segurança da informação. Atualmente estou estudando para a Network Security Expert (NSE) 4, ao mesmo tempo em que transformo cada estudo em simulações de implementação dos ambientes, como IPsec VPN, SD-WANs, roteamento e etc, realizados em um laboratório hospedado no Eve-NG. Estou cursando um Técnico em Segurança Cibernética pelo Senac-DF, com previsão de conclusão em maio de 2026. 
-  
-  Meu grande objetivo é desenvolver uma forte base técnica no que diz respeito ao funcionamento e interconexão dos sistemas, implementação e configuração, administração e gerenciamento de redes e servidores, troubleshooting avançado, pentesting. Também tenho o interesse de explorar e implementar a integração de inteligencia artificial e automação em operações de infraestrutura e cibersegurança.
+I'm an aspiring Network and Cybersecurity Engineer, currently studying and developing practical skills in IT infrastructure, networking, Linux systems, and information security.
+
+I'm currently preparing for the Fortinet NSE 4 certification while turning theoretical knowledge into practical implementation scenarios through network simulations in my EVE-NG lab. My hands-on studies include IPsec VPNs, SD-WAN, routing, firewall configuration, and other networking and security technologies.
+
+I'm also pursuing a Technical Degree in Cybersecurity at Senac-DF, with an expected graduation date of May 2027.
+
+My main goal is to develop a strong technical foundation in understanding how systems communicate and interact, designing and implementing infrastructure, configuring and managing networks and servers, advanced troubleshooting, and penetration testing.
+
+I'm also interested in exploring and implementing Artificial Intelligence and automation in infrastructure management and cybersecurity operations, combining these technologies to develop more efficient, scalable, and secure environments.
 
 ## Technical Interests
-Network Engineering & Infrastructure
-Network Security & Cybersecurity
-Linux Systems Administration
-Routing, Switching & SD-WAN
-VPN Technologies & Network Segmentation
-Infrastructure Troubleshooting
-Penetration Testing
-Cloud Computing
-Automation, Python & Artificial Intelligence
+
+- Network Engineering & Infrastructure
+- Network Security & Cybersecurity
+- Linux Systems Administration
+- Routing, Switching & SD-WAN
+- VPN Technologies & Network Segmentation
+- Infrastructure Troubleshooting
+- Penetration Testing
+- Cloud Computing & DevOps
+- Automation, Python & Artificial Intelligence
 
 ## Current Focus
 
-Fortinet NSE 4 preparation
-
-Hands-on network and security labs using EVE-NG
-
-IPsec VPN and SD-WAN implementation
-
-Network infrastructure and security fundamentals
-<!--
+- Fortinet NSE 4 preparation
+- Hands-on network and security labs using EVE-NG
+- IPsec VPN and SD-WAN implementation
+- Network infrastructure and security fundamentals
+- Linux systems administration
 **Lucianodavid01/Lucianodavid01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
